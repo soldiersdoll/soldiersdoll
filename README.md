@@ -19,7 +19,10 @@ bld. but not  commie red
 </br>
 red-white -and-blue red
   </td></tr></table>
+
+</div> 
+ <div align="center">
    
-<img alt="ehgnda" src="https://github.com/user-attachments/assets/5b61b3d9-e6f5-45b7-99ac-e2bec7c4d868" /> $$\color{#153738}dad\\color{#2a534b}dy\\color{#446e60}'s\ \color{#446e60}pret\\color{#638a75}ty\ \color{#638a75}bam\\color{#88a58f}bi$$ 
+<img alt="ea" src="https://github.com/user-attachments/assets/5b61b3d9-e6f5-45b7-99ac-e2bec7c4d868" /> $$\color{#153738}dad\\color{#2a534b}dy\\color{#446e60}'s\ \color{#446e60}pret\\color{#638a75}ty\ \color{#638a75}bam\\color{#88a58f}bi$$ 
 
 
