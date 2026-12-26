@@ -6,18 +6,13 @@
 <table><tr><td>
   </div> 
  <div align="center">
-
-<a href="https://github.com/ivokltz"> ivokltz</a> main pls follow :(
-</br>
-soldier boy's left bicep !
-</br>
-i do hvy bennies on him 
-</br>
-</br>
-bld. but not  commie red
-</br>
+<a href="https://github.com/ivokltz"> ivokltz</a> main pls follow :( <br>
+soldier boy's left bicep ! <br>
+i do hvy bennies on him <br>
+<br>
+bld. but not  commie red <br>
 red-white -and-blue red
-  </td></tr></table>
+</td></tr></table>
 </div> 
  <div align="center">
    
