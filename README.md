@@ -1,9 +1,14 @@
+  </div> 
+ <div align="center">
+   
 <table><tr><td>
-  
-<p align="center"> 
-  $$\color{#4f653e}dad\\color{#687e50}dy's\ \color{#859763}bam\\color{#a4b17b}bi$$
+  </div> 
+ <div align="center">
+   
+$$\color{#2a534b}dad\\color{#446e60}dy's\ \color{#638a75}bam\\color{#88a58f}bi$$ <img alt="IMG-2156" src="https://github.com/user-attachments/assets/04b09412-679b-42ae-9ea4-38f786d16a3a" />
+
 </br>
-<img alt="tumblr_45a6121606474888491f7413660beb82_9aead6a1_2048 (1) (1) (1)" src="https://github.com/user-attachments/assets/4950f3c6-482c-47f4-88e7-b9536c9224cb" />
+<img alt="ben" src="https://github.com/user-attachments/assets/0998c408-2a8b-40b9-b3da-a8318b060c8f" />
 
   </td></tr></table>
 
