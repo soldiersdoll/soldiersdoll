@@ -23,6 +23,7 @@ red-white -and-blue red
 </div> 
  <div align="center">
    
-<img alt="ehgnda" src="https://github.com/user-attachments/assets/3f5d95e5-43c6-4a09-a0c7-12cb8280cb14" />$$\color{#153738}dad\\color{#2a534b}dy\\color{#446e60}'s\ \color{#446e60}pret\\color{#638a75}ty\ \color{#638a75}bam\\color{#88a58f}bi$$ 
+<img alt="ehgnda" src="https://github.com/user-attachments/assets/3f5d95e5-43c6-4a09-a0c7-12cb8280cb14" />
+$$\color{#153738}dad\\color{#2a534b}dy\\color{#446e60}'s\ \color{#446e60}pret\\color{#638a75}ty\ \color{#638a75}bam\\color{#88a58f}bi$$ 
 
 
