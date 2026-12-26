@@ -8,7 +8,7 @@
   </div> 
  <div align="center">
 
-<a href="https://github.com/ivokltz"> ivokltz</a>⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀pls follow
+<a href="https://github.com/ivokltz"> ivokltz</a> main pls follow :(
 </br>
 soldier boy's left bicep !
 </br>
