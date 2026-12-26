@@ -12,10 +12,10 @@
 </br>
 soldier boy's left bicep
 </br>
-i do hvy bennies on him !
+i do hvy bennies on him 
 </br>
 </br>
-blooded. but not  commie red
+blood. but not  commie red
 </br>
 red-white -and-blue red
   </td></tr></table>
