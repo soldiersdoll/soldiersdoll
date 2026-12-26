@@ -17,7 +17,7 @@ i do hvy bennies on him
 </br>
 bld. but not  commie red
 </br>
-red-white -and-blue red
+red-white―and-blue red
   </td></tr></table>
    
 $$\color{#153738}dad\\color{#2a534b}dy\\color{#446e60}'s\ \color{#446e60}pret\\color{#638a75}ty\ \color{#638a75}bam\\color{#88a58f}bi$$ 
