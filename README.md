@@ -19,7 +19,6 @@ bld. but not  commie red
 </br>
 red-white -and-blue red
   </td></tr></table>
-
 </div> 
  <div align="center">
    
