@@ -11,7 +11,7 @@ soldier boy's left bicep ! <br>
 i do hvy bennies on him <br>
 <br>
 bld. but not  commie red <br>
-red-white -and-blue red
+red-white--and-blue red
 </td></tr></table>
 </div> 
  <div align="center">
